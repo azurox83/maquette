@@ -1,0 +1,89 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Background */
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 43%, rgba(0,212,255,1) 100%);
+}
+
+/* Carte centrale */
+.container{
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(0,0,0,0.3);
+}
+
+/* Titre */
+h1{
+    color: white;
+    font-size: 3rem;
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Animation titre */
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Boutons */
+.btn{
+    display: inline-block;
+    padding: 15px 30px;
+    margin: 10px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Hover bouton */
+.btn:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* Bouton secondaire */
+.btn-secondary{
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+.description{
+    color: white;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+.code-box{
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: left;
+    color: #00ffcc;
+    font-family: monospace;
+    margin-bottom: 30px;
+    overflow-x: auto;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Basics</title>
+    <link rel="stylesheet" href="/css/acueil.css">
+    <link rel="icon" type="image/png" href="../img/jslogo.png">
+</head>
+<body>
+
+<div class="container">
+    <h1>JavaScript Basics</h1>
+
+    <p class="description">
+        JavaScript makes web pages interactive.
+    </p>
+
+    <div class="code-box">
+        <pre>
+<button onclick="sayHello()">Click me</button>
+            <audio id="bg-music" autoplay loop muted playsinline>
+    <source src="../music/soulfi8729-luthfi-begin-149703.mp3" type="audio/mpeg">
+            </audio>
+<script>
+    const music = document.getElementById("bg-music");
+
+    window.addEventListener("click", function () {
+        music.muted = false;
+        music.play();
+    }, { once: true });
+</script>
+
+
+<script>
+function sayHello() {
+    alert("Hello World!");
+}
+</script>
+        </pre>
+    </div>
+
+    <a href="acueil.html" class="btn btn-secondary">Back</a>
+</div>
+
+</body>
+</html>

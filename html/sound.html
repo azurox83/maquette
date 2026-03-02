@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Musique de fond</title>
+</head>
+<body>
+
+<h1>Back music test</h1>
+
+<audio id="bg-music" autoplay loop muted playsinline>
+    <source src="../music/soulfi8729-luthfi-begin-149703.mp3" type="audio/mpeg">
+    Votre navigateur ne supporte pas l'audio.
+</audio>
+
+<script>
+    const music = document.getElementById("bg-music");
+
+    window.addEventListener("click", function () {
+        music.muted = false;
+        music.play();
+    }, { once: true });
+</script>
+
+</body>
+</html>
